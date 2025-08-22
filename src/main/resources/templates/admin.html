@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Quản trị viên</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="welcome-section">
+            <h1 class="welcome-title">🛠️ Dashboard Quản trị viên</h1>
+            <p class="welcome-subtitle">Chào mừng đến với khu vực dành cho Admin</p>
+        </div>
+        
+        <div class="user-info">
+            <div class="user-name">👨‍💼 <span th:text="${username != null ? username : 'Admin'}">Admin</span></div>
+            <div class="user-role">🔑 Quản trị viên hệ thống</div>
+            
+            
+            
+            <p style="margin-top: 20px; color: #e74c3c; font-weight: bold;">
+                ⚠️ Bạn đang sử dụng tài khoản có quyền Quản trị viên
+            </p>
+            
+            <div style="margin-top: 30px;">
+                <a href="/user" class="login-btn" style="margin-right: 10px; background: linear-gradient(45deg, #3498db, #2980b9);">
+                    Xem trang User
+                </a>
+                <a href="/logout" class="logout-btn">🚪 Đăng xuất</a>
+                   </div>
+        </div>
+    </div>  
+</body>
+</html>

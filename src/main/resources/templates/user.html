@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Người dùng</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="welcome-section">
+            <h1 class="welcome-title">👤 Dashboard Người dùng</h1>
+            <p class="welcome-subtitle">Chào mừng bạn đến với hệ thống</p>
+        </div>
+        
+        <div class="user-info">
+            <div class="user-name">👋 Xin chào, <span th:text="${username != null ? username : 'User'}">User</span>!</div>
+            <div class="user-role">🎯 Người dùng thông thường</div>
+            
+          
+            
+            
+            
+            <div style="margin-top: 30px;">
+                <a href="/" class="login-btn" style="margin-right: 10px; background: linear-gradient(45deg, #95a5a6, #7f8c8d);">
+                    Về trang chủ
+                </a>
+                <a href="/logout" class="logout-btn">🚪 Đăng xuất</a>
+                
+            </div>
+        </div>
+    </div>
+</body>
+</html>

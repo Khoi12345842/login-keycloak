@@ -1,0 +1,25 @@
+server:
+  port: 8080   # hoặc 8081
+  servlet:
+    session:
+      timeout: 5s    # Session timeout - 30 giây cho test
+spring:
+  security:
+    oauth2:
+      client:
+        provider:
+          keycloak:
+            issuer-uri: http://localhost:8081/realms/demo   # cổng Keycloak của bạn
+            user-name-attribute: preferred_username
+        registration:
+          keycloak:
+            client-id: spring-app
+            client-authentication-method: none          # public client
+            authorization-grant-type: authorization_code
+            scope: openid,profile,email
+            redirect-uri: http://localhost:8080/login/oauth2/code/keycloak
+            # không khai báo client-secret
+
+
+
+
